@@ -1,0 +1,37 @@
+{
+  "_comment": "Numbers transcribed from the cited papers. Nothing here was produced by this repository. Re-check against the originals before publishing.",
+  "jiang2025_frontiers_physics": {
+    "ref": "Jiang et al., Front. Phys. 13:1582819 (2025), doi:10.3389/fphy.2025.1582819",
+    "pipeline_fwd_plus_adj_table8": {
+      "128": {"W": 2896, "DF": 1790, "DT": 80, "T": 54400, "CNOT": 189300, "Clifford1q": 42440},
+      "192": {"W": 3216, "DF": 2154, "DT": 96, "T": 60928, "CNOT": 212652, "Clifford1q": 47520},
+      "256": {"W": 3536, "DF": 2518, "DT": 112, "T": 75072, "CNOT": 261148, "Clifford1q": 58564}
+    },
+    "round_in_place_forward_only_table9": {
+      "128": {"W": 1608, "DF": 1636, "DT": 80},
+      "192": {"W": 1672, "DF": 1966, "DT": 96},
+      "256": {"W": 1736, "DF": 2296, "DT": 112}
+    },
+    "other_aes128_pipeline_rows_table8": {
+      "Jaques[26]":   {"W": 3936, "DF": 2827, "DT": 120},
+      "HuangSun[27]a": {"W": 3936, "DF": 2198, "DT": 80},
+      "Jang[35]":     {"W": 6372, "DF": 1856, "DT": 80},
+      "Liu[37]":      {"W": 3689, "DF": 1600, "DT": 80},
+      "HuangSun[27]b": {"W": 5576, "DF": 2312, "DT": 60},
+      "Jiang":        {"W": 2896, "DF": 1790, "DT": 80}
+    }
+  },
+  "langenberg2020_ieee_tqe": {
+    "ref": "Langenberg, Pham, Steinwandt, IEEE TQE 1, 2500112 (2020)",
+    "per_instance": {
+      "128": {"W": 864, "Toffoli": 16940, "ToffoliDepth": 1880, "sbox_layers": 47, "mixcol": 15, "ark_depth": 142},
+      "192": {"W": 896, "Toffoli": 19580, "ToffoliDepth": 1640, "sbox_layers": 41, "mixcol": 18, "ark_depth": 254, "ark_depth_text": 208},
+      "256": {"W": 1232, "Toffoli": 23760, "ToffoliDepth": 2160, "sbox_layers": 54, "mixcol": 22, "ark_depth": 267}
+    },
+    "sbox_clifford_t_depth": 600,
+    "mixcolumn_depth": 39,
+    "published_grover_depth": {"128": [1.39, 79], "192": [1.23, 111], "256": [1.61, 143]},
+    "pairs_rk": {"128": 1, "192": 2, "256": 2}
+  },
+  "maxdepth": {"2^40": 40, "2^64": 64, "2^96": 96}
+}
