@@ -1,0 +1,10 @@
+k,policy,p,MD_log2,N_sub,N_keys,passed,total,pass_rate,seed,status
+128,pso_taint,4,40,64,64,4096,4096,1.0,42,PASS
+128,pso_taint,4,64,64,64,4096,4096,1.0,42,PASS
+128,pso_taint,4,96,64,64,4096,4096,1.0,42,PASS_TRIVIAL_m0
+192,pso_taint,4,40,64,64,4096,4096,1.0,42,PASS
+192,pso_taint,4,64,64,64,4096,4096,1.0,42,PASS
+192,pso_taint,4,96,64,64,4096,4096,1.0,42,PASS
+256,pso_taint,4,40,64,64,4096,4096,1.0,42,PASS
+256,pso_taint,4,64,64,64,4096,4096,1.0,42,PASS
+256,pso_taint,4,96,64,64,4096,4096,1.0,42,PASS

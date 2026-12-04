@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aesqc"
+version = "1.0.0"
+description = "MAXDEPTH-aware cost modeling, co-optimized circular key buffering, and subspace-aware oracle specialization (SAOD) for quantum AES Grover key recovery."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Trong Thua Huynh"},
+  {name = "Le Gioi Ho"},
+  {name = "Cong Sang Duong"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+figures = ["numpy", "pandas", "matplotlib"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["aesqc*"]
+
