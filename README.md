@@ -1,4 +1,4 @@
-# aesqc — MAXDEPTH-Aware Cost Modeling & Quantum AES Oracle Verification
+# aesqc - MAXDEPTH-Aware Cost Modeling & Quantum AES Oracle Verification
 
 Official companion repository for the manuscript:
 > **"MAXDEPTH-Aware Cost Modeling and Re-Evaluation of Quantum AES Oracles for Grover Key Recovery"**
